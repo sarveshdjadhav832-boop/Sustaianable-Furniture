@@ -2,237 +2,782 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sustainable Furniture</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<title>Sustainable Furniture | Green Living</title>
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f5ef;
-            color: #26352b;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        header {
-            background: #234b35;
-            color: white;
-            padding: 25px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f5ef;
+    color: #26382d;
+    line-height: 1.7;
+}
 
-        header h2 {
-            font-size: 25px;
-        }
+header {
+    background: #193d2b;
+    color: white;
+    padding: 20px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-        }
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
-        .hero {
-            padding: 70px 8%;
-            display: flex;
-            align-items: center;
-            gap: 40px;
-            flex-wrap: wrap;
-        }
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
 
-        .hero-text {
-            flex: 1;
-            min-width: 280px;
-        }
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
 
-        .hero h1 {
-            font-size: 48px;
-            margin-bottom: 20px;
-            color: #234b35;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
 
-        .hero p {
-            font-size: 18px;
-            line-height: 1.7;
-            margin-bottom: 25px;
-        }
+nav a:hover {
+    color: #b8d9a8;
+}
 
-        .hero img {
-            width: 100%;
-            max-width: 450px;
-            border-radius: 15px;
-        }
+section {
+    padding: 75px 8%;
+    min-height: 75vh;
+}
 
-        .btn {
-            display: inline-block;
-            background: #234b35;
-            color: white;
-            padding: 14px 25px;
-            border-radius: 8px;
-            text-decoration: none;
-        }
+h1, h2, h3 {
+    line-height: 1.3;
+}
 
-        section {
-            padding: 55px 8%;
-        }
+h2 {
+    font-size: 36px;
+    color: #234b35;
+    margin-bottom: 25px;
+}
 
-        section h2 {
-            text-align: center;
-            font-size: 32px;
-            margin-bottom: 30px;
-            color: #234b35;
-        }
+h3 {
+    color: #234b35;
+    margin-bottom: 12px;
+}
 
-        .about {
-            background: white;
-            text-align: center;
-            line-height: 1.8;
-            font-size: 17px;
-        }
+p {
+    margin-bottom: 15px;
+}
 
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 25px;
-        }
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    background: #e5eadf;
+}
 
-        .card {
-            background: white;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 12px #00000012;
-        }
+.hero-content {
+    flex: 1;
+    min-width: 280px;
+}
 
-        .card img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-        }
+.hero h1 {
+    font-size: 52px;
+    color: #193d2b;
+    margin-bottom: 20px;
+}
 
-        .card h3 {
-            padding: 15px 15px 5px;
-            color: #234b35;
-        }
+.hero p {
+    font-size: 18px;
+}
 
-        .card p {
-            padding: 10px 15px 20px;
-            line-height: 1.6;
-        }
+.hero img {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 18px;
+}
 
-        .contact {
-            background: #e4eadf;
-            text-align: center;
-            line-height: 1.8;
-        }
+.btn {
+    display: inline-block;
+    background: #234b35;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-top: 15px;
+}
 
-        footer {
-            background: #234b35;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
+.btn:hover {
+    background: #386b4c;
+}
 
-        @media (max-width: 600px) {
-            .hero h1 {
-                font-size: 36px;
-            }
+.light {
+    background: white;
+}
 
-            nav a {
-                margin-left: 0;
-                margin-right: 12px;
-            }
-        }
-    </style>
+.center {
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #00000012;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3,
+.card p {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.card h3 {
+    margin-top: 15px;
+}
+
+.info-box {
+    background: #e5eadf;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    align-items: center;
+}
+
+.two-column img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.steps {
+    counter-reset: step;
+}
+
+.step {
+    background: white;
+    padding: 25px;
+    margin: 18px 0;
+    border-left: 5px solid #527b53;
+    border-radius: 8px;
+}
+
+.step h3 {
+    margin-bottom: 8px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.stat {
+    background: #234b35;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.stat h3 {
+    color: #d2e5c6;
+    font-size: 25px;
+}
+
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+footer {
+    background: #193d2b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+@media (max-width: 700px) {
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+
+    header {
+        position: static;
+    }
+
+    nav {
+        gap: 10px;
+    }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-    <h2>🌿 Sustainable Furniture</h2>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#designs">Designs</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <div class="navbar">
+        <div class="logo">🌿 Sustainable Furniture</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#materials">Materials</a>
+            <a href="#designs">Designs</a>
+            <a href="#process">Process</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#impact">Impact</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
 </header>
 
-<div class="hero" id="home">
-    <div class="hero-text">
-        <h1>Furniture for a Greener Future</h1>
+<!-- PAGE 1: HOME -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1>Designing a Greener Future</h1>
+
         <p>
-            Discover sustainable furniture that combines creativity,
+            Sustainable furniture brings together creativity,
             functionality, and environmental responsibility.
-            Better designs today, a better planet tomorrow.
+            Our project explores furniture solutions that
+            support a better and greener lifestyle.
         </p>
-        <a href="#designs" class="btn">Explore Designs</a>
+
+        <p>
+            Discover how thoughtful design and responsible
+            material selection can transform the way we live.
+        </p>
+
+        <a href="#about" class="btn">Explore Our Project</a>
     </div>
 
     <img
-        src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=80"
-        alt="Eco-friendly furniture interior">
-</div>
-
-<section class="about" id="about">
-    <h2>About Our Project</h2>
-    <p>
-        Sustainable Furniture is a project focused on creating
-        environmentally friendly furniture using responsible
-        materials and thoughtful design. Our goal is to reduce
-        waste, encourage reuse, and promote durable furniture
-        for everyday life.
-    </p>
+    src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=80"
+    alt="Natural furniture interior">
 </section>
 
-<section id="designs">
-    <h2>Our Furniture Designs</h2>
+<!-- PAGE 2: ABOUT -->
+
+<section class="light" id="about">
+
+    <h2>About Our Project</h2>
+
+    <div class="two-column">
+
+        <div>
+            <p>
+                Sustainable Furniture is an innovative project
+                focused on designing furniture that is useful,
+                durable, attractive, and environmentally
+                responsible.
+            </p>
+
+            <p>
+                Traditional furniture production can consume
+                large amounts of natural resources and generate
+                waste. Sustainable design aims to reduce these
+                problems through better planning, material
+                selection, and efficient manufacturing.
+            </p>
+
+            <p>
+                Our project encourages the use of renewable,
+                recycled, reusable, and responsibly sourced
+                materials wherever suitable.
+            </p>
+
+            <div class="info-box">
+                <h3>Our Vision</h3>
+                <p>
+                    To promote a future where furniture is
+                    designed with respect for people,
+                    resources, and the environment.
+                </p>
+            </div>
+        </div>
+
+        <img
+        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
+        alt="Sustainable modern interior">
+
+    </div>
+
+    <h3>Project Objectives</h3>
+
+    <ul>
+        <li>Promote environmentally responsible furniture design.</li>
+        <li>Reduce unnecessary material consumption.</li>
+        <li>Encourage reuse and recycling of suitable materials.</li>
+        <li>Improve furniture durability and usability.</li>
+        <li>Develop creative and modern furniture concepts.</li>
+        <li>Increase awareness about sustainable living.</li>
+    </ul>
+
+</section>
+
+<!-- PAGE 3: MATERIALS -->
+
+<section id="materials">
+
+    <h2>Sustainable Materials</h2>
+
+    <p>
+        Material selection is one of the most important
+        aspects of sustainable furniture. The right material
+        can improve durability, reduce waste, and support
+        responsible resource use.
+    </p>
 
     <div class="cards">
 
         <div class="card">
             <img
-                src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=80"
-                alt="Wooden chair">
-            <h3>Eco-Friendly Chair</h3>
-            <p>A simple and functional chair inspired by natural materials.</p>
+            src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=80"
+            alt="Wood furniture">
+
+            <h3>Responsibly Sourced Wood</h3>
+
+            <p>
+                Wood from responsibly managed forests can
+                provide strong, durable, and renewable
+                furniture material when properly sourced.
+            </p>
         </div>
 
         <div class="card">
             <img
-                src="https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=700&q=80"
-                alt="Wooden table">
-            <h3>Sustainable Table</h3>
-            <p>A practical furniture concept designed for everyday use.</p>
+            src="https://images.unsplash.com/photo-1538688423619-a81d3f23454b?auto=format&fit=crop&w=700&q=80"
+            alt="Bamboo furniture">
+
+            <h3>Bamboo</h3>
+
+            <p>
+                Bamboo is a fast-growing plant used in
+                furniture, panels, and decorative products.
+                It can be a useful renewable material.
+            </p>
         </div>
 
         <div class="card">
             <img
-                src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=80"
-                alt="Sustainable living room">
-            <h3>Green Living</h3>
-            <p>Modern furniture ideas that support a greener lifestyle.</p>
+            src="https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=700&q=80"
+            alt="Reclaimed wood table">
+
+            <h3>Reclaimed Wood</h3>
+
+            <p>
+                Reclaimed wood gives previously used timber
+                another purpose and can reduce the need
+                for newly harvested materials.
+            </p>
+        </div>
+
+        <div class="card">
+            <img
+            src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=700&q=80"
+            alt="Modern furniture">
+
+            <h3>Recycled Materials</h3>
+
+            <p>
+                Suitable recycled materials such as metal
+                and plastic can be used in furniture
+                components and accessories.
+            </p>
         </div>
 
     </div>
+
+    <div class="info-box">
+        <h3>Important Material Consideration</h3>
+        <p>
+            A material is not automatically sustainable
+            simply because it is natural or recycled.
+            Durability, transportation, processing,
+            coatings, and end-of-life disposal should
+            also be considered.
+        </p>
+    </div>
+
 </section>
 
-<section class="contact" id="contact">
-    <h2>Our Mission</h2>
+<!-- PAGE 4: DESIGNS -->
+
+<section class="light" id="designs">
+
+    <h2>Our Furniture Designs</h2>
+
     <p>
-        Design responsibly. Reduce waste. Create a sustainable future.
+        Sustainable furniture can be designed for homes,
+        offices, educational spaces, and public areas.
+        These concepts demonstrate how functionality
+        and environmental responsibility can work together.
     </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img
+            src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=80"
+            alt="Chair design">
+
+            <h3>Eco-Friendly Chair</h3>
+
+            <p>
+                A comfortable seating concept using
+                durable materials and a simple structure
+                to reduce unnecessary components.
+            </p>
+        </div>
+
+        <div class="card">
+            <img
+            src="https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=700&q=80"
+            alt="Furniture table">
+
+            <h3>Multipurpose Table</h3>
+
+            <p>
+                A versatile table designed for studying,
+                working, and everyday activities.
+            </p>
+        </div>
+
+        <div class="card">
+            <img
+            src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=80"
+            alt="Living room furniture">
+
+            <h3>Modular Furniture</h3>
+
+            <p>
+                Furniture that can be rearranged or
+                adapted to different spaces and needs.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="info-box">
+        <h3>Design Principles</h3>
+
+        <ul>
+            <li>Simple and efficient construction.</li>
+            <li>Comfortable and user-friendly design.</li>
+            <li>Easy maintenance and repair.</li>
+            <li>Long-lasting materials and components.</li>
+            <li>Adaptability for different uses.</li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- PAGE 5: PROCESS -->
+
+<section id="process">
+
+    <h2>Design and Manufacturing Process</h2>
+
+    <p>
+        Sustainable furniture development follows
+        a systematic process to ensure that the
+        final product is functional, safe, and
+        environmentally considerate.
+    </p>
+
+    <div class="steps">
+
+        <div class="step">
+            <h3>01. Identify the Requirement</h3>
+            <p>
+                Understand the purpose of the furniture,
+                its users, available space, and expected
+                functionality.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>02. Concept Development</h3>
+            <p>
+                Prepare sketches and explore different
+                design ideas that satisfy the requirements.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>03. Material Selection</h3>
+            <p>
+                Select appropriate materials based on
+                strength, availability, durability,
+                environmental impact, and cost.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>04. 3D Modelling</h3>
+            <p>
+                Develop a digital model using CAD software
+                to understand the shape, dimensions,
+                and assembly of the furniture.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>05. Prototype Development</h3>
+            <p>
+                Create a prototype or model to evaluate
+                design, stability, usability, and
+                manufacturing feasibility.
+            </p>
+        </div>
+
+        <div class="step">
+            <h3>06. Testing and Improvement</h3>
+            <p>
+                Check the design and make improvements
+                based on performance, comfort,
+                safety, and material efficiency.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PAGE 6: BENEFITS -->
+
+<section class="light" id="benefits">
+
+    <h2>Benefits of Sustainable Furniture</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3 style="padding:20px;">🌱 Environmental Benefits</h3>
+            <p>
+                Sustainable furniture can help reduce
+                resource consumption, support reuse,
+                and minimize avoidable waste.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 style="padding:20px;">💰 Economic Benefits</h3>
+            <p>
+                Durable and repairable furniture can
+                provide long-term value and reduce
+                the need for frequent replacement.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 style="padding:20px;">🏡 Practical Benefits</h3>
+            <p>
+                Modular and multipurpose furniture
+                can improve space utilization and
+                adapt to changing requirements.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 style="padding:20px;">🎨 Design Benefits</h3>
+            <p>
+                Sustainable design encourages
+                creativity, simplicity, natural
+                aesthetics, and innovative solutions.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="info-box">
+        <h3>Why Durability Matters</h3>
+        <p>
+            Furniture that lasts longer can reduce
+            replacement frequency. Designing products
+            for maintenance, repair, and reuse is
+            an important part of sustainability.
+        </p>
+    </div>
+
+</section>
+
+<!-- PAGE 7: ENVIRONMENTAL IMPACT -->
+
+<section id="impact">
+
+    <h2>Environmental Impact</h2>
+
+    <p>
+        Furniture production affects the environment
+        through raw material extraction, manufacturing,
+        transportation, product use, and disposal.
+        Sustainable furniture considers the entire
+        product life cycle.
+    </p>
+
+    <div class="stats">
+
+        <div class="stat">
+            <h3>Reduce</h3>
+            <p>Unnecessary material consumption</p>
+        </div>
+
+        <div class="stat">
+            <h3>Reuse</h3>
+            <p>Materials and furniture components</p>
+        </div>
+
+        <div class="stat">
+            <h3>Repair</h3>
+            <p>Extend furniture service life</p>
+        </div>
+
+        <div class="stat">
+            <h3>Recycle</h3>
+            <p>Recover suitable materials</p>
+        </div>
+
+    </div>
+
+    <div class="info-box">
+        <h3>Life Cycle Approach</h3>
+
+        <ul>
+            <li>Choose materials with responsible sourcing.</li>
+            <li>Use manufacturing methods efficiently.</li>
+            <li>Reduce packaging and transportation impacts.</li>
+            <li>Design products for easy maintenance.</li>
+            <li>Plan for reuse or recycling at end of life.</li>
+        </ul>
+    </div>
+
+    <p>
+        The overall environmental benefit depends
+        on the materials, production methods,
+        product lifespan, and how the furniture
+        is used and disposed of.
+    </p>
+
+</section>
+
+<!-- PAGE 8: CONTACT -->
+
+<section class="light center" id="contact">
+
+    <h2>Contact Our Project Team</h2>
+
+    <p>
+        Thank you for visiting our Sustainable
+        Furniture project website.
+    </p>
+
+    <p>
+        Our project promotes creative design,
+        responsible material use, and a greener
+        approach to everyday furniture.
+    </p>
+
+    <div class="contact-box">
+
+        <h3>Project Information</h3>
+
+        <p><strong>Project:</strong> Sustainable Furniture</p>
+
+        <p><strong>Domain:</strong> Sustainable Design</p>
+
+        <p><strong>Purpose:</strong> Eco-friendly furniture concepts</p>
+
+        <p><strong>Website:</strong> Student Project</p>
+
+        <h3>Our Mission</h3>
+
+        <p>
+            To inspire sustainable living through
+            thoughtful furniture design and
+            responsible use of resources.
+        </p>
+
+    </div>
+
 </section>
 
 <footer>
-    <p>© 2026 Sustainable Furniture Project | Designed for a Greener Future</p>
+
+    <p>🌿 Sustainable Furniture Project</p>
+
+    <p>Design Responsibly. Live Sustainably.</p>
+
+    <p>© 2026 Sustainable Furniture</p>
+
 </footer>
 
 </body>
