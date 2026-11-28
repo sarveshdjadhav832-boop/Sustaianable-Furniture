@@ -4,780 +4,293 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Sustainable Furniture | Green Living</title>
+<title>Sustainable Furniture Project</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f6f5ef;
-    color: #26382d;
-    line-height: 1.7;
-}
-
-header {
-    background: #193d2b;
-    color: white;
-    padding: 20px 6%;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.logo {
-    font-size: 24px;
-    font-weight: bold;
-}
-
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #b8d9a8;
-}
-
-section {
-    padding: 75px 8%;
-    min-height: 75vh;
-}
-
-h1, h2, h3 {
-    line-height: 1.3;
-}
-
-h2 {
-    font-size: 36px;
-    color: #234b35;
-    margin-bottom: 25px;
-}
-
-h3 {
-    color: #234b35;
-    margin-bottom: 12px;
-}
-
-p {
-    margin-bottom: 15px;
-}
-
-.hero {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    flex-wrap: wrap;
-    background: #e5eadf;
-}
-
-.hero-content {
-    flex: 1;
-    min-width: 280px;
-}
-
-.hero h1 {
-    font-size: 52px;
-    color: #193d2b;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    font-size: 18px;
-}
-
-.hero img {
-    width: 100%;
-    max-width: 480px;
-    border-radius: 18px;
-}
-
-.btn {
-    display: inline-block;
-    background: #234b35;
-    color: white;
-    padding: 13px 25px;
-    border-radius: 7px;
-    text-decoration: none;
-    margin-top: 15px;
-}
-
-.btn:hover {
-    background: #386b4c;
-}
-
-.light {
-    background: white;
-}
-
-.center {
-    text-align: center;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 25px;
-    margin-top: 30px;
-}
-
-.card {
-    background: white;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 5px 18px #00000012;
-    padding-bottom: 20px;
-}
-
-.card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
-
-.card h3,
-.card p {
-    padding-left: 20px;
-    padding-right: 20px;
-}
-
-.card h3 {
-    margin-top: 15px;
-}
-
-.info-box {
-    background: #e5eadf;
-    padding: 25px;
-    border-radius: 12px;
-    margin: 25px 0;
-}
-
-.two-column {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 35px;
-    align-items: center;
-}
-
-.two-column img {
-    width: 100%;
-    border-radius: 15px;
-}
-
-ul {
-    padding-left: 25px;
-    margin-bottom: 20px;
-}
-
-li {
-    margin-bottom: 10px;
-}
-
-.steps {
-    counter-reset: step;
-}
-
-.step {
-    background: white;
-    padding: 25px;
-    margin: 18px 0;
-    border-left: 5px solid #527b53;
-    border-radius: 8px;
-}
-
-.step h3 {
-    margin-bottom: 8px;
-}
-
-.stats {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 20px;
-    margin-top: 30px;
-}
-
-.stat {
-    background: #234b35;
-    color: white;
-    padding: 25px;
-    text-align: center;
-    border-radius: 12px;
-}
-
-.stat h3 {
-    color: #d2e5c6;
-    font-size: 25px;
-}
-
-.contact-box {
-    max-width: 650px;
-    margin: auto;
-    background: white;
-    padding: 30px;
-    border-radius: 15px;
-}
-
-input, textarea {
-    width: 100%;
-    padding: 13px;
-    margin: 10px 0;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 16px;
-}
-
-footer {
-    background: #193d2b;
-    color: white;
-    text-align: center;
-    padding: 30px;
-}
-
-footer p {
-    margin: 5px;
-}
-
-@media (max-width: 700px) {
-    .hero h1 {
-        font-size: 38px;
-    }
-
-    h2 {
-        font-size: 29px;
-    }
-
-    header {
-        position: static;
-    }
-
-    nav {
-        gap: 10px;
-    }
-}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f4f1e8;color:#26352c;line-height:1.7}
+header{background:#193d2b;color:white;padding:18px 5%;position:sticky;top:0;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:22px;font-weight:bold}
+nav{display:flex;gap:14px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:13px}
+nav a:hover{color:#d8b875}
+section{padding:65px 7%;scroll-margin-top:90px}
+h1,h2,h3{line-height:1.3}
+h1{font-size:clamp(38px,6vw,65px);color:#193d2b}
+h2{font-size:35px;color:#234b35;margin-bottom:20px}
+h3{color:#234b35;margin-bottom:10px}
+p{margin-bottom:15px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:#e3e8db;min-height:75vh}
+.hero img{width:100%;border-radius:15px;max-height:500px;object-fit:cover}
+.kicker{color:#547b54;letter-spacing:3px;font-size:12px;font-weight:bold;margin-bottom:12px}
+.btn{display:inline-block;background:#234b35;color:white;padding:12px 22px;border-radius:6px;text-decoration:none;margin-top:10px}
+.btn:hover{background:#547b54}
+.light{background:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:25px}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px #0001}
+.card img,.card video{width:100%;height:250px;object-fit:cover;display:block;background:#ddd}
+.card .content{padding:20px}
+.tag{display:inline-block;background:#e5eadf;color:#234b35;padding:4px 10px;border-radius:20px;font-size:12px;margin-bottom:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.two img{width:100%;border-radius:14px}
+.box{background:#e5eadf;padding:22px;border-left:5px solid #547b54;border-radius:8px;margin:25px 0}
+ul{padding-left:22px;margin-bottom:20px}
+li{margin-bottom:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:25px}
+.step{background:white;padding:22px;border-top:4px solid #d8b875;border-radius:9px}
+.step b{color:#547b54;display:block;margin-bottom:8px}
+footer{background:#193d2b;color:white;text-align:center;padding:30px}
+footer p{margin:5px}
+@media(max-width:750px){.hero,.two{grid-template-columns:1fr}.hero{min-height:auto}section{padding:45px 6%}header{position:static}.card img,.card video{height:220px}}
 </style>
 </head>
 
 <body>
 
 <header>
-    <div class="navbar">
-        <div class="logo">🌿 Sustainable Furniture</div>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#materials">Materials</a>
-            <a href="#designs">Designs</a>
-            <a href="#process">Process</a>
-            <a href="#benefits">Benefits</a>
-            <a href="#impact">Impact</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </div>
+<div class="nav">
+<div class="logo">🌿 Sustainable Furniture</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#materials">Materials</a>
+<a href="#laser">Laser Cutting</a>
+<a href="#process">Preparation</a>
+<a href="#product">Product</a>
+<a href="#benefits">Benefits</a>
+<a href="#gallery">Gallery</a>
+</nav>
+</div>
 </header>
 
 <!-- PAGE 1: HOME -->
-
 <section class="hero" id="home">
-
-    <div class="hero-content">
-        <h1>Designing a Greener Future</h1>
-
-        <p>
-            Sustainable furniture brings together creativity,
-            functionality, and environmental responsibility.
-            Our project explores furniture solutions that
-            support a better and greener lifestyle.
-        </p>
-
-        <p>
-            Discover how thoughtful design and responsible
-            material selection can transform the way we live.
-        </p>
-
-        <a href="#about" class="btn">Explore Our Project</a>
-    </div>
-
-    <img
-    src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=80"
-    alt="Natural furniture interior">
+<div>
+<div class="kicker">SUSTAINABLE DESIGN PROJECT</div>
+<h1>Furniture for a Greener Future</h1>
+<p>Welcome to our Sustainable Furniture project. This project explores furniture design, material preparation, laser cutting and the development of an illuminated display shelf.</p>
+<p>Our work combines creative design, digital fabrication and practical furniture concepts.</p>
+<a class="btn" href="#about">Explore Our Project</a>
+</div>
+<img src="img3.jpeg" alt="Completed illuminated display shelf">
 </section>
 
 <!-- PAGE 2: ABOUT -->
-
 <section class="light" id="about">
-
-    <h2>About Our Project</h2>
-
-    <div class="two-column">
-
-        <div>
-            <p>
-                Sustainable Furniture is an innovative project
-                focused on designing furniture that is useful,
-                durable, attractive, and environmentally
-                responsible.
-            </p>
-
-            <p>
-                Traditional furniture production can consume
-                large amounts of natural resources and generate
-                waste. Sustainable design aims to reduce these
-                problems through better planning, material
-                selection, and efficient manufacturing.
-            </p>
-
-            <p>
-                Our project encourages the use of renewable,
-                recycled, reusable, and responsibly sourced
-                materials wherever suitable.
-            </p>
-
-            <div class="info-box">
-                <h3>Our Vision</h3>
-                <p>
-                    To promote a future where furniture is
-                    designed with respect for people,
-                    resources, and the environment.
-                </p>
-            </div>
-        </div>
-
-        <img
-        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
-        alt="Sustainable modern interior">
-
-    </div>
-
-    <h3>Project Objectives</h3>
-
-    <ul>
-        <li>Promote environmentally responsible furniture design.</li>
-        <li>Reduce unnecessary material consumption.</li>
-        <li>Encourage reuse and recycling of suitable materials.</li>
-        <li>Improve furniture durability and usability.</li>
-        <li>Develop creative and modern furniture concepts.</li>
-        <li>Increase awareness about sustainable living.</li>
-    </ul>
-
+<div class="kicker">01 / PROJECT INTRODUCTION</div>
+<h2>About Our Project</h2>
+<div class="two">
+<div>
+<p>Our Sustainable Furniture project focuses on developing a furniture display unit through planned design and fabrication. The project includes preparing sheet material, using laser cutting to create profiles, arranging components and presenting the completed shelf.</p>
+<p>The final prototype shown in our photographs contains multiple display compartments, curved shelf edges, a central support and warm lighting.</p>
+<h3>Project Objectives</h3>
+<ul>
+<li>Understand the furniture fabrication process.</li>
+<li>Explore digital cutting for accurate shapes.</li>
+<li>Develop a useful display furniture concept.</li>
+<li>Improve material planning and reduce waste.</li>
+<li>Combine functionality with attractive design.</li>
+</ul>
+</div>
+<img src="img2.jpeg" alt="Shelf prototype">
+</div>
+<div class="box"><b>Project focus:</b> Material preparation, laser cutting, furniture construction and an illuminated display-shelf prototype.</div>
 </section>
 
 <!-- PAGE 3: MATERIALS -->
-
 <section id="materials">
-
-    <h2>Sustainable Materials</h2>
-
-    <p>
-        Material selection is one of the most important
-        aspects of sustainable furniture. The right material
-        can improve durability, reduce waste, and support
-        responsible resource use.
-    </p>
-
-    <div class="cards">
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=80"
-            alt="Wood furniture">
-
-            <h3>Responsibly Sourced Wood</h3>
-
-            <p>
-                Wood from responsibly managed forests can
-                provide strong, durable, and renewable
-                furniture material when properly sourced.
-            </p>
-        </div>
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1538688423619-a81d3f23454b?auto=format&fit=crop&w=700&q=80"
-            alt="Bamboo furniture">
-
-            <h3>Bamboo</h3>
-
-            <p>
-                Bamboo is a fast-growing plant used in
-                furniture, panels, and decorative products.
-                It can be a useful renewable material.
-            </p>
-        </div>
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=700&q=80"
-            alt="Reclaimed wood table">
-
-            <h3>Reclaimed Wood</h3>
-
-            <p>
-                Reclaimed wood gives previously used timber
-                another purpose and can reduce the need
-                for newly harvested materials.
-            </p>
-        </div>
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=700&q=80"
-            alt="Modern furniture">
-
-            <h3>Recycled Materials</h3>
-
-            <p>
-                Suitable recycled materials such as metal
-                and plastic can be used in furniture
-                components and accessories.
-            </p>
-        </div>
-
-    </div>
-
-    <div class="info-box">
-        <h3>Important Material Consideration</h3>
-        <p>
-            A material is not automatically sustainable
-            simply because it is natural or recycled.
-            Durability, transportation, processing,
-            coatings, and end-of-life disposal should
-            also be considered.
-        </p>
-    </div>
-
+<div class="kicker">02 / MATERIAL PREPARATION</div>
+<h2>Materials and Preparation</h2>
+<p>Material preparation is an important stage before furniture fabrication. The sheet is positioned on the machine bed and the required outlines are arranged for cutting.</p>
+<div class="grid">
+<div class="card">
+<img src="lasercutting2.jpeg" alt="Material positioned on laser cutter">
+<div class="content">
+<span class="tag">Machine setup</span>
+<h3>Sheet Preparation</h3>
+<p>The sheet material is placed flat on the machine bed. Its position is checked before the cutting process begins.</p>
+</div>
+</div>
+<div class="card">
+<img src="lasercutting1.jpeg" alt="Laser cutting machine preparation">
+<div class="content">
+<span class="tag">Preparation</span>
+<h3>Preparing the Layout</h3>
+<p>Required shapes are planned and arranged on the sheet to prepare the components for the furniture design.</p>
+</div>
+</div>
+<div class="card">
+<img src="img1.jpeg" alt="Furniture project preparation">
+<div class="content">
+<span class="tag">Project work</span>
+<h3>Component Preparation</h3>
+<p>Prepared parts are organized for the next stages of fabrication and assembly.</p>
+</div>
+</div>
+</div>
+<div class="box">The exact material type and thickness should be added according to the specifications used in your project.</div>
 </section>
 
-<!-- PAGE 4: DESIGNS -->
-
-<section class="light" id="designs">
-
-    <h2>Our Furniture Designs</h2>
-
-    <p>
-        Sustainable furniture can be designed for homes,
-        offices, educational spaces, and public areas.
-        These concepts demonstrate how functionality
-        and environmental responsibility can work together.
-    </p>
-
-    <div class="cards">
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=80"
-            alt="Chair design">
-
-            <h3>Eco-Friendly Chair</h3>
-
-            <p>
-                A comfortable seating concept using
-                durable materials and a simple structure
-                to reduce unnecessary components.
-            </p>
-        </div>
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1499933374294-4584851497cc?auto=format&fit=crop&w=700&q=80"
-            alt="Furniture table">
-
-            <h3>Multipurpose Table</h3>
-
-            <p>
-                A versatile table designed for studying,
-                working, and everyday activities.
-            </p>
-        </div>
-
-        <div class="card">
-            <img
-            src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=80"
-            alt="Living room furniture">
-
-            <h3>Modular Furniture</h3>
-
-            <p>
-                Furniture that can be rearranged or
-                adapted to different spaces and needs.
-            </p>
-        </div>
-
-    </div>
-
-    <div class="info-box">
-        <h3>Design Principles</h3>
-
-        <ul>
-            <li>Simple and efficient construction.</li>
-            <li>Comfortable and user-friendly design.</li>
-            <li>Easy maintenance and repair.</li>
-            <li>Long-lasting materials and components.</li>
-            <li>Adaptability for different uses.</li>
-        </ul>
-    </div>
-
+<!-- PAGE 4: LASER CUTTING -->
+<section class="light" id="laser">
+<div class="kicker">03 / DIGITAL FABRICATION</div>
+<h2>Laser Cutting Process</h2>
+<div class="two">
+<div>
+<p>Laser cutting is a computer-controlled fabrication process in which a focused laser follows a programmed path to cut or mark material.</p>
+<p>In our project, the laser cutting machine is used to prepare the required furniture profiles from sheet material.</p>
+<h3>Process Overview</h3>
+<ul>
+<li>Position the sheet material on the machine bed.</li>
+<li>Prepare the required cutting layout.</li>
+<li>Set up the machine for the selected material.</li>
+<li>The laser head follows the programmed profile.</li>
+<li>Cut components are collected for further work.</li>
+</ul>
+<div class="box"><b>Advantages:</b> Laser cutting can create detailed shapes, repeatable profiles and accurate components from a planned digital layout.</div>
+</div>
+<div class="card">
+<video controls preload="metadata" poster="lasercutting2.jpeg">
+<source src="lasercutting.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+<div class="content">
+<h3>Laser Cutting Demonstration</h3>
+<p>Video showing the laser cutting machine during project fabrication.</p>
+</div>
+</div>
+</div>
 </section>
 
-<!-- PAGE 5: PROCESS -->
-
+<!-- PAGE 5: PREPARATION AND PROCESS -->
 <section id="process">
-
-    <h2>Design and Manufacturing Process</h2>
-
-    <p>
-        Sustainable furniture development follows
-        a systematic process to ensure that the
-        final product is functional, safe, and
-        environmentally considerate.
-    </p>
-
-    <div class="steps">
-
-        <div class="step">
-            <h3>01. Identify the Requirement</h3>
-            <p>
-                Understand the purpose of the furniture,
-                its users, available space, and expected
-                functionality.
-            </p>
-        </div>
-
-        <div class="step">
-            <h3>02. Concept Development</h3>
-            <p>
-                Prepare sketches and explore different
-                design ideas that satisfy the requirements.
-            </p>
-        </div>
-
-        <div class="step">
-            <h3>03. Material Selection</h3>
-            <p>
-                Select appropriate materials based on
-                strength, availability, durability,
-                environmental impact, and cost.
-            </p>
-        </div>
-
-        <div class="step">
-            <h3>04. 3D Modelling</h3>
-            <p>
-                Develop a digital model using CAD software
-                to understand the shape, dimensions,
-                and assembly of the furniture.
-            </p>
-        </div>
-
-        <div class="step">
-            <h3>05. Prototype Development</h3>
-            <p>
-                Create a prototype or model to evaluate
-                design, stability, usability, and
-                manufacturing feasibility.
-            </p>
-        </div>
-
-        <div class="step">
-            <h3>06. Testing and Improvement</h3>
-            <p>
-                Check the design and make improvements
-                based on performance, comfort,
-                safety, and material efficiency.
-            </p>
-        </div>
-
-    </div>
-
+<div class="kicker">04 / FABRICATION WORK</div>
+<h2>Preparation and Manufacturing</h2>
+<p>The furniture prototype is developed through a sequence of planning, preparation, cutting, assembly and finishing activities.</p>
+<div class="steps">
+<div class="step"><b>STEP 01</b><h3>Design Planning</h3><p>Plan the overall furniture shape, shelf arrangement and required components.</p></div>
+<div class="step"><b>STEP 02</b><h3>Material Preparation</h3><p>Prepare the sheet material and arrange the cutting layout.</p></div>
+<div class="step"><b>STEP 03</b><h3>Laser Cutting</h3><p>Cut the planned profiles using the laser cutting machine.</p></div>
+<div class="step"><b>STEP 04</b><h3>Component Assembly</h3><p>Arrange and fit the prepared components to form the furniture structure.</p></div>
+<div class="step"><b>STEP 05</b><h3>Finishing</h3><p>Check the structure, edges, appearance and overall presentation.</p></div>
+</div>
+<div class="box">
+<h3>Manufacturing Observation</h3>
+<p>The project photos show the laser machine, sheet preparation and the developed shelf prototype. The exact joining method and dimensions can be added from your workshop records.</p>
+</div>
 </section>
 
-<!-- PAGE 6: BENEFITS -->
-
-<section class="light" id="benefits">
-
-    <h2>Benefits of Sustainable Furniture</h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3 style="padding:20px;">🌱 Environmental Benefits</h3>
-            <p>
-                Sustainable furniture can help reduce
-                resource consumption, support reuse,
-                and minimize avoidable waste.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3 style="padding:20px;">💰 Economic Benefits</h3>
-            <p>
-                Durable and repairable furniture can
-                provide long-term value and reduce
-                the need for frequent replacement.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3 style="padding:20px;">🏡 Practical Benefits</h3>
-            <p>
-                Modular and multipurpose furniture
-                can improve space utilization and
-                adapt to changing requirements.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3 style="padding:20px;">🎨 Design Benefits</h3>
-            <p>
-                Sustainable design encourages
-                creativity, simplicity, natural
-                aesthetics, and innovative solutions.
-            </p>
-        </div>
-
-    </div>
-
-    <div class="info-box">
-        <h3>Why Durability Matters</h3>
-        <p>
-            Furniture that lasts longer can reduce
-            replacement frequency. Designing products
-            for maintenance, repair, and reuse is
-            an important part of sustainability.
-        </p>
-    </div>
-
+<!-- PAGE 6: FINAL PRODUCT -->
+<section class="light" id="product">
+<div class="kicker">05 / PROJECT OUTCOME</div>
+<h2>Illuminated Display Shelf</h2>
+<div class="two">
+<div>
+<p>The final furniture concept is a tall display shelf designed to hold small decorative objects. The structure includes two curved shelving sections and a central vertical support.</p>
+<h3>Design Features</h3>
+<ul>
+<li>Multiple open display compartments.</li>
+<li>Curved front edges.</li>
+<li>Central support section.</li>
+<li>Warm lighting inside the shelves.</li>
+<li>Space for decorative objects and collectibles.</li>
+</ul>
+<p>The lighting highlights the shape of the shelves and gives the display unit an attractive appearance.</p>
+</div>
+<img src="img3.jpeg" alt="Final illuminated furniture shelf">
+</div>
+<div class="grid">
+<div class="card">
+<img src="img2.jpeg" alt="Display shelf without objects">
+<div class="content"><h3>Structure and Shelves</h3><p>The empty shelf shows the compartment arrangement and overall structure.</p></div>
+</div>
+<div class="card">
+<img src="img3.jpeg" alt="Display shelf with decorative objects">
+<div class="content"><h3>Final Presentation</h3><p>Decorative objects demonstrate the use of the shelf compartments.</p></div>
+</div>
+</div>
 </section>
 
-<!-- PAGE 7: ENVIRONMENTAL IMPACT -->
-
-<section id="impact">
-
-    <h2>Environmental Impact</h2>
-
-    <p>
-        Furniture production affects the environment
-        through raw material extraction, manufacturing,
-        transportation, product use, and disposal.
-        Sustainable furniture considers the entire
-        product life cycle.
-    </p>
-
-    <div class="stats">
-
-        <div class="stat">
-            <h3>Reduce</h3>
-            <p>Unnecessary material consumption</p>
-        </div>
-
-        <div class="stat">
-            <h3>Reuse</h3>
-            <p>Materials and furniture components</p>
-        </div>
-
-        <div class="stat">
-            <h3>Repair</h3>
-            <p>Extend furniture service life</p>
-        </div>
-
-        <div class="stat">
-            <h3>Recycle</h3>
-            <p>Recover suitable materials</p>
-        </div>
-
-    </div>
-
-    <div class="info-box">
-        <h3>Life Cycle Approach</h3>
-
-        <ul>
-            <li>Choose materials with responsible sourcing.</li>
-            <li>Use manufacturing methods efficiently.</li>
-            <li>Reduce packaging and transportation impacts.</li>
-            <li>Design products for easy maintenance.</li>
-            <li>Plan for reuse or recycling at end of life.</li>
-        </ul>
-    </div>
-
-    <p>
-        The overall environmental benefit depends
-        on the materials, production methods,
-        product lifespan, and how the furniture
-        is used and disposed of.
-    </p>
-
+<!-- PAGE 7: SUSTAINABILITY -->
+<section id="benefits">
+<div class="kicker">06 / ENVIRONMENTAL RESPONSIBILITY</div>
+<h2>Sustainability and Benefits</h2>
+<p>Sustainable furniture considers the materials used, the manufacturing process, product durability and the possibility of reuse or recycling.</p>
+<div class="grid">
+<div class="card"><div class="content"><h3>Material Efficiency</h3><p>Careful cutting layout can help use sheet material efficiently and reduce unnecessary offcuts.</p></div></div>
+<div class="card"><div class="content"><h3>Durability</h3><p>Furniture designed for long-term use can reduce the need for frequent replacement.</p></div></div>
+<div class="card"><div class="content"><h3>Repair and Reuse</h3><p>Repairable or reusable components can help extend the useful life of furniture.</p></div></div>
+<div class="card"><div class="content"><h3>Creative Design</h3><p>Thoughtful design can combine practical use with attractive appearance.</p></div></div>
+</div>
+<div class="box">
+<h3>Our Sustainability Approach</h3>
+<p>Plan material use carefully, reduce avoidable waste, make durable products and consider repair or reuse at the end of the furniture's life.</p>
+</div>
 </section>
 
-<!-- PAGE 8: CONTACT -->
+<!-- PAGE 8: GALLERY -->
+<section class="light" id="gallery">
+<div class="kicker">07 / PROJECT GALLERY</div>
+<h2>Photos and Videos</h2>
+<p>Explore the visual record of our material preparation, laser cutting work and furniture prototype.</p>
+<div class="grid">
+<div class="card">
+<img src="lasercutting2.jpeg" alt="Laser cutting setup">
+<div class="content"><h3>Laser Cutting Setup</h3><p>Sheet material placed on the cutting bed.</p></div>
+</div>
+<div class="card">
+<img src="lasercutting1.jpeg" alt="Machine preparation photo">
+<div class="content"><h3>Machine Preparation</h3><p>Preparation work before fabrication.</p></div>
+</div>
+<div class="card">
+<img src="img1.jpeg" alt="Project work photo">
+<div class="content"><h3>Project Preparation</h3><p>Furniture project preparation and work.</p></div>
+</div>
+<div class="card">
+<img src="img2.jpeg" alt="Shelf prototype">
+<div class="content"><h3>Shelf Prototype</h3><p>Display structure before arranging objects.</p></div>
+</div>
+<div class="card">
+<img src="img3.jpeg" alt="Completed shelf">
+<div class="content"><h3>Completed Display</h3><p>Final illuminated shelf presentation.</p></div>
+</div>
+<div class="card">
+<video controls preload="metadata" poster="img3.jpeg">
+<source src="vdo11.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+<div class="content"><h3>Furniture Video</h3><p>Project furniture design video.</p></div>
+</div>
+<div class="card">
+<video controls preload="metadata" poster="lasercutting2.jpeg">
+<source src="lasercutting.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+<div class="content"><h3>Laser Cutting Video</h3><p>Laser cutting process footage.</p></div>
+</div>
+</div>
+</section>
 
-<section class="light center" id="contact">
-
-    <h2>Contact Our Project Team</h2>
-
-    <p>
-        Thank you for visiting our Sustainable
-        Furniture project website.
-    </p>
-
-    <p>
-        Our project promotes creative design,
-        responsible material use, and a greener
-        approach to everyday furniture.
-    </p>
-
-    <div class="contact-box">
-
-        <h3>Project Information</h3>
-
-        <p><strong>Project:</strong> Sustainable Furniture</p>
-
-        <p><strong>Domain:</strong> Sustainable Design</p>
-
-        <p><strong>Purpose:</strong> Eco-friendly furniture concepts</p>
-
-        <p><strong>Website:</strong> Student Project</p>
-
-        <h3>Our Mission</h3>
-
-        <p>
-            To inspire sustainable living through
-            thoughtful furniture design and
-            responsible use of resources.
-        </p>
-
-    </div>
-
+<!-- PAGE 9: CONCLUSION -->
+<section id="conclusion">
+<div class="kicker">08 / CONCLUSION</div>
+<h2>Conclusion</h2>
+<p class="intro">The Sustainable Furniture project demonstrates the journey from material preparation and laser cutting to the development of an illuminated display shelf.</p>
+<p>The project highlights the role of digital fabrication in producing shaped furniture components and shows how compartment design and lighting can improve the final presentation.</p>
+<div class="box">
+<h3>Project Takeaway</h3>
+<p>Good furniture design combines functionality, careful fabrication, visual appeal and responsible material use. Planning each stage helps transform a design idea into a practical prototype.</p>
+</div>
+<p><b>Project:</b> Sustainable Furniture</p>
+<p><b>Focus:</b> Material preparation, laser cutting, furniture design and sustainability</p>
 </section>
 
 <footer>
-
-    <p>🌿 Sustainable Furniture Project</p>
-
-    <p>Design Responsibly. Live Sustainably.</p>
-
-    <p>© 2026 Sustainable Furniture</p>
-
+<p><strong>🌿 Sustainable Furniture Project</strong></p>
+<p>Thoughtful design for a greener future.</p>
+<p>Student Project Website</p>
 </footer>
 
 </body>
